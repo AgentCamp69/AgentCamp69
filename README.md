@@ -11,7 +11,7 @@ some of the stuff that i do is, working on eaglercraft clients, making minecraft
 <h2 align="left">Languages</h3>
 
 <p align="left">
-  <a href="https://webassembly.org" title="WebAssembly"><img src="https://8upload.com/view/9618cd00095a" width="48" height="48" alt="Python" /></a>&nbsp;
+  <a href="https://webassembly.org" title="WebAssembly"><img src="https://imglink.cc/cdn/kUrG_KTOGh.webp" width="48" height="48" alt="Python" /></a>&nbsp;
   <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" /></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" /></a>&nbsp;
