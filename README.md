@@ -75,10 +75,11 @@
 - **Minecraft Server** — Self-hosted Minecraft server for school.
 - **Web Development** — Learning front-end and back-end development.
 ---
-<h2 align="left">🤖 Regarding AI Usage in My Projects</h2>
+
+<h2 align="left"> Regarding AI Usage in My Projects</h2>
 
 <p>
-  It's 2026. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. The technology isn't going anywhere, and the industry isn't going to slow down just because you're uncomfortable with change. You can either learn to adapt or get left behind. Your choice.
+  It's 2026. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. The technology isn't going anywhere, and the industry isn't going to slow down just because you're uncomfortable with change. You can either adapt or get left behind. Your choice.
 </p>
 
 <p>
