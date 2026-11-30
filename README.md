@@ -25,7 +25,7 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python" />
   </a>&nbsp;
   <a href="https://webassembly.org/" title="WebAssembly">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webassembly/webassembly-original.svg" width="44" height="44" alt="WebAssembly" />
+    <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/webassembly/default.svg" width="44" height="44" alt="WebAssembly" />
   </a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" alt="HTML" />
@@ -58,10 +58,10 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code" />
   </a>&nbsp;
   <a href="https://www.virtualbox.org/" title="VirtualBox">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg" width="44" height="44" alt="VirtualBox" />
+    <img src="https://raw.githubusercontent.com/VirtualBox/virtualbox/main/doc/manual/en_US/images/vboxlogo.svg" width="44" height="44" alt="VirtualBox" />
   </a>&nbsp;
   <a href="https://rea.tools/" title="REA">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="44" height="44" alt="REA" />
+    <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/wrench.svg" width="44" height="44" alt="REA" />
   </a>&nbsp;
   <a href="https://git-scm.com/" title="Git">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" />
