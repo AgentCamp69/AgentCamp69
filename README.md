@@ -74,7 +74,7 @@
 - **Eaglercraft Client Development** — Working on a custom client for school.
 - **Minecraft Server** — Self-hosted Minecraft server for school.
 - **Web Development** — Learning front-end and back-end development.
----
+  
 
 <h2 align="left"> Regarding AI Usage in My Projects</h2>
 
