@@ -1,4 +1,4 @@
-&#x20;\<h1 align="left">yo its agent\</h1>
+&#x20;\<h1 align="left">I Am Agent 👋\</h1>
 
 \<p align="left">
 &#x20; I'm Agent. I enjoy building projects, experimenting with technology,
@@ -18,11 +18,11 @@
 
 ---
 
-\<h2 align="left"> Languages\</h2>
+\<h2 align="left">💻 Languages\</h2>
 
 \<p align="left">
 &#x20; \<a href="[https://www.python.org/](https://www.python.org/)" title="Python">
-&#x20;   \<img src="[https://cdn.simpleicons.org/python/3776AB](https://cdn.simpleicons.org/python/3776AB)" width="44" height="44" alt="Python" />
+&#x20;   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="44" height="44" alt="Python" />
 &#x20; \</a>\&nbsp;
 &#x20; \<a href="[https://webassembly.org/](https://webassembly.org/)" title="WebAssembly">
 &#x20;   \<img src="[https://cdn.simpleicons.org/webassembly/654FF0](https://cdn.simpleicons.org/webassembly/654FF0)" width="44" height="44" alt="WebAssembly" />
@@ -45,11 +45,11 @@
 &#x20; \<b>Primary language:\</b> Python
 \</p>
 
-\<h2 align="left"> Software & Tools\</h2>
+\<h2 align="left">🛠️ Software & Tools\</h2>
 
 \<p align="left">   \<a href="[https://www.jetbrains.com/clion/](https://www.jetbrains.com/clion/)" title="CLion">     \<img src="[https://cdn.simpleicons.org/clion/FFFFFF](https://cdn.simpleicons.org/clion/FFFFFF)" width="44" height="44" alt="CLion" />   \</a>\&nbsp;   \<a href="[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)" title="IntelliJ IDEA">     \<img src="[https://cdn.simpleicons.org/intellijidea/FFFFFF](https://cdn.simpleicons.org/intellijidea/FFFFFF)" width="44" height="44" alt="IntelliJ IDEA" />   \</a>\&nbsp;   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" title="VS Code">     \<img src="[https://cdn.simpleicons.org/visualstudiocode/007ACC](https://cdn.simpleicons.org/visualstudiocode/007ACC)" width="44" height="44" alt="VS Code" />   \</a>\&nbsp;   \<a href="[https://www.virtualbox.org/](https://www.virtualbox.org/)" title="VirtualBox">     \<img src="[https://cdn.simpleicons.org/virtualbox/2F61B4](https://cdn.simpleicons.org/virtualbox/2F61B4)" width="44" height="44" alt="VirtualBox" />   \</a>\&nbsp;   \<a href="[https://rea.tools/](https://rea.tools/)" title="REA">     \<img src="[https://www.google.com/s2/favicons?domain=rea.tools&sz=128](https://www.google.com/s2/favicons?domain=rea.tools\&sz=128)" width="44" height="44" alt="REA" />   \</a>\&nbsp;   \<a href="[https://git-scm.com/](https://git-scm.com/)" title="Git">     \<img src="[https://cdn.simpleicons.org/git/F05032](https://cdn.simpleicons.org/git/F05032)" width="44" height="44" alt="Git" />   \</a> \</p>
 
-\<h2 align="left"> Current Projects\</h2>
+\<h2 align="left">🚀 Current Projects\</h2>
 
 - **Eaglercraft Client Development** — Working on a custom client for school.
 - **Minecraft Server** — Self-hosted Minecraft server for school.
