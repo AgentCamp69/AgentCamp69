@@ -2,28 +2,31 @@
 <h1 align="left">I Am Agent 👋</h1>
 
 <p align="left">
-  I'm Agent. I enjoy building projects, experimenting with technology, and learning new things!
+  I'm Agent. I enjoy building projects, experimenting with technology,
+  and learning new things!
 </p>
 
 <p align="left">
-  I mainly work on <b>Eaglercraft clients</b>, <b>Minecraft-Servers</b>,
+  I mainly work on <b>Eaglercraft clients</b>, <b>Minecraft servers</b>,
   <b>plugins</b>, and other software projects.
 </p>
 
 ---
 
-![Snake animation Contribution Graph](https://raw.githubusercontent.com/Anmol-Baranwal/Anmol-Baranwal/output/github-contribution-grid-snake-dark.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Anmol-Baranwal/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
 
 ---
 
-<h2 align="left">Languages</h2>
+<h2 align="left">💻 Languages</h2>
 
 <p align="left">
-  <a href="https://webassembly.org/" title="WebAssembly">
-    <img src="https://cdn.simpleicons.org/webassembly/654FF0" width="44" height="44" alt="WebAssembly" />
-  </a>&nbsp; <-- I am mostly familiar with python.--!
   <a href="https://www.python.org/" title="Python">
     <img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" />
+  </a>&nbsp;
+  <a href="https://webassembly.org/" title="WebAssembly">
+    <img src="https://cdn.simpleicons.org/webassembly/654FF0" width="44" height="44" alt="WebAssembly" />
   </a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML">
     <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML" />
@@ -39,7 +42,11 @@
   </a>
 </p>
 
-<h2 align="left">Software & Tools</h2>
+<p align="left">
+  <b>Primary language:</b> Python
+</p>
+
+<h2 align="left">🛠️ Software & Tools</h2>
 
 <p align="left">
   <a href="https://www.jetbrains.com/clion/" title="CLion">
@@ -59,17 +66,17 @@
   </a>&nbsp;
   <a href="https://git-scm.com/" title="Git">
     <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" />
-  </a>&nbsp;
+  </a>
 </p>
 
-<h2 align="left">My Current Projectsh2>
+<h2 align="left">🚀 Current Projects</h2>
 
-- Eaglercraft Client Development ( Working On School Client )
-- Minecraft Server ( Self-Hosted - For School ) 
-- Front-End & Back-End (LITTLE) Development
+- **Eaglercraft Client Development** — Working on a custom client for school.
+- **Minecraft Server** — Self-hosted Minecraft server for school.
+- **Web Development** — Learning front-end and back-end development.
 
 ---
 
 <p align="center">
-  <i>Building Cool Tools & Projects, Breaking My Computer More Than Seeing My Family :3, But Learning Along The Way.</i> 
+  <i>Building cool tools, breaking my computer more often than I'd like, and learning along the way :3</i>
 </p>
