@@ -20,34 +20,32 @@
 
 \<h2 align="left">💻 Languages\</h2>
 
-\<p align="left">
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)" title="Python">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="44" height="44" alt="Python" />
-&#x20; \</a>\&nbsp;
-&#x20; \<a href="[https://webassembly.org/](https://webassembly.org/)" title="WebAssembly">
-&#x20;   \<img src="[https://cdn.simpleicons.org/webassembly/654FF0](https://cdn.simpleicons.org/webassembly/654FF0)" width="44" height="44" alt="WebAssembly" />
-&#x20; \</a>\&nbsp;
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)" title="HTML">
-&#x20;   \<img src="[https://cdn.simpleicons.org/html5/E34F26](https://cdn.simpleicons.org/html5/E34F26)" width="44" height="44" alt="HTML" />
-&#x20; \</a>\&nbsp;
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)" title="CSS">
-&#x20;   \<img src="[https://cdn.simpleicons.org/css/1572B6](https://cdn.simpleicons.org/css/1572B6)" width="44" height="44" alt="CSS" />
-&#x20; \</a>\&nbsp;
-&#x20; \<a href="[https://isocpp.org/](https://isocpp.org/)" title="C++">
-&#x20;   \<img src="[https://cdn.simpleicons.org/cplusplus/00599C](https://cdn.simpleicons.org/cplusplus/00599C)" width="44" height="44" alt="C++" />
-&#x20; \</a>\&nbsp;
-&#x20; \<a href="[https://www.java.com/](https://www.java.com/)" title="Java">
-&#x20;   \<img src="[https://cdn.simpleicons.org/openjdk/FFFFFF](https://cdn.simpleicons.org/openjdk/FFFFFF)" width="44" height="44" alt="Java" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://www.python.org/](https://www.python.org/)" title="Python">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="44" height="44" alt="Python" />   \</a>\&nbsp;   \<a href="[https://webassembly.org/](https://webassembly.org/)" title="WebAssembly">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webassembly/webassembly-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webassembly/webassembly-original.svg)" width="44" height="44" alt="WebAssembly" />   \</a>\&nbsp;   \<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)" title="HTML">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="44" height="44" alt="HTML" />   \</a>\&nbsp;   \<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)" title="CSS">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="44" height="44" alt="CSS" />   \</a>\&nbsp;   \<a href="[https://isocpp.org/](https://isocpp.org/)" title="C++">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="44" height="44" alt="C++" />   \</a>\&nbsp;   \<a href="[https://www.java.com/](https://www.java.com/)" title="Java">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)" width="44" height="44" alt="Java" />   \</a> \</p>
 
-\<p align="left">
-&#x20; \<b>Primary language:\</b> Python
-\</p>
+\<p align="left">   \<b>Primary language:\</b> Python \</p>
 
 \<h2 align="left">🛠️ Software & Tools\</h2>
 
-\<p align="left">   \<a href="[https://www.jetbrains.com/clion/](https://www.jetbrains.com/clion/)" title="CLion">     \<img src="[https://cdn.simpleicons.org/clion/FFFFFF](https://cdn.simpleicons.org/clion/FFFFFF)" width="44" height="44" alt="CLion" />   \</a>\&nbsp;   \<a href="[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)" title="IntelliJ IDEA">     \<img src="[https://cdn.simpleicons.org/intellijidea/FFFFFF](https://cdn.simpleicons.org/intellijidea/FFFFFF)" width="44" height="44" alt="IntelliJ IDEA" />   \</a>\&nbsp;   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" title="VS Code">     \<img src="[https://cdn.simpleicons.org/visualstudiocode/007ACC](https://cdn.simpleicons.org/visualstudiocode/007ACC)" width="44" height="44" alt="VS Code" />   \</a>\&nbsp;   \<a href="[https://www.virtualbox.org/](https://www.virtualbox.org/)" title="VirtualBox">     \<img src="[https://cdn.simpleicons.org/virtualbox/2F61B4](https://cdn.simpleicons.org/virtualbox/2F61B4)" width="44" height="44" alt="VirtualBox" />   \</a>\&nbsp;   \<a href="[https://rea.tools/](https://rea.tools/)" title="REA">     \<img src="[https://www.google.com/s2/favicons?domain=rea.tools&sz=128](https://www.google.com/s2/favicons?domain=rea.tools\&sz=128)" width="44" height="44" alt="REA" />   \</a>\&nbsp;   \<a href="[https://git-scm.com/](https://git-scm.com/)" title="Git">     \<img src="[https://cdn.simpleicons.org/git/F05032](https://cdn.simpleicons.org/git/F05032)" width="44" height="44" alt="Git" />   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.jetbrains.com/clion/](https://www.jetbrains.com/clion/)" title="CLion">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg)" width="44" height="44" alt="CLion" />
+&#x20; \</a>\&nbsp;
+&#x20; \<a href="[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)" title="IntelliJ IDEA">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg)" width="44" height="44" alt="IntelliJ IDEA" />
+&#x20; \</a>\&nbsp;
+&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" title="VS Code">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="44" height="44" alt="VS Code" />
+&#x20; \</a>\&nbsp;
+&#x20; \<a href="[https://www.virtualbox.org/](https://www.virtualbox.org/)" title="VirtualBox">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg)" width="44" height="44" alt="VirtualBox" />
+&#x20; \</a>\&nbsp;
+&#x20; \<a href="[https://rea.tools/](https://rea.tools/)" title="REA">
+&#x20;   \<img src="[https://www.google.com/s2/favicons?domain=rea.tools&sz=128](https://www.google.com/s2/favicons?domain=rea.tools\&sz=128)" width="44" height="44" alt="REA" />
+&#x20; \</a>\&nbsp;
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)" title="Git">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="44" height="44" alt="Git" />
+&#x20; \</a>
+\</p>
 
 \<h2 align="left">🚀 Current Projects\</h2>
 
@@ -55,7 +53,7 @@
 - **Minecraft Server** — Self-hosted Minecraft server for school.
 - **Web Development** — Learning front-end and back-end development.
 
-\<h2 align="left">🤖 Regarding AI Usage in My Projects\</h2>
+\<h2 align="left"> Regarding AI Usage in My Projects\</h2>
 
 \<p>
 &#x20; It's 2026, and this is the harsh reality some of you simply cannot accept: AI is changing the world, and it's not waiting for you to catch up. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. You can either adapt or get left behind. Your choice.
