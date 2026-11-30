@@ -60,20 +60,17 @@
   <a href="https://git-scm.com/" title="Git">
     <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" />
   </a>&nbsp;
-  <a href="https://github.com/" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" />
-  </a>
 </p>
 
 <h2 align="left">🚀 Currently Working On</h2>
 
 - Eaglercraft client development
-- Minecraft server infrastructure
-- Minecraft plugins and custom systems
+- Minecraft server
+- Custom Minecraft plugins
 - Web development and programming projects
 
 ---
 
 <p align="center">
-  <i>building things, breaking things, learning along the way.</i>
+  <i>building things, breaking things, but learning along the way.</i>
 </p>
