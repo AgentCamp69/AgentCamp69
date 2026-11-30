@@ -22,22 +22,22 @@
 
 <p align="left">
   <a href="https://www.python.org/" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python" />
   </a>&nbsp;
   <a href="https://webassembly.org/" title="WebAssembly">
-    <img src="https://cdn.simpleicons.org/webassembly/654FF0" width="44" height="44" alt="WebAssembly" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webassembly/webassembly-original.svg" width="44" height="44" alt="WebAssembly" />
   </a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML">
-    <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" alt="HTML" />
   </a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS">
-    <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" height="44" alt="CSS" />
   </a>&nbsp;
   <a href="https://isocpp.org/" title="C++">
-    <img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" />
   </a>&nbsp;
   <a href="https://www.java.com/" title="Java">
-    <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="44" height="44" alt="Java" />
   </a>
 </p>
 
@@ -49,22 +49,22 @@
 
 <p align="left">
   <a href="https://www.jetbrains.com/clion/" title="CLion">
-    <img src="https://skillicons.dev/icons?i=clion" width="44" height="44" alt="CLion" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg" width="44" height="44" alt="CLion" />
   </a>&nbsp;
   <a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA">
-    <img src="https://skillicons.dev/icons?i=idea" width="44" height="44" alt="IntelliJ IDEA" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="44" height="44" alt="IntelliJ IDEA" />
   </a>&nbsp;
   <a href="https://code.visualstudio.com/" title="VS Code">
-    <img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code" />
   </a>&nbsp;
   <a href="https://www.virtualbox.org/" title="VirtualBox">
-    <img src="https://cdn.simpleicons.org/virtualbox/2F61B4" width="44" height="44" alt="VirtualBox" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg" width="44" height="44" alt="VirtualBox" />
   </a>&nbsp;
   <a href="https://rea.tools/" title="REA">
-    <img src="https://www.google.com/s2/favicons?domain=rea.tools&sz=128" width="44" height="44" alt="REA" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="44" height="44" alt="REA" />
   </a>&nbsp;
   <a href="https://git-scm.com/" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" />
   </a>
 </p>
 
