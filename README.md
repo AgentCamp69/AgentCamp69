@@ -74,6 +74,22 @@
 - **Eaglercraft Client Development** — Working on a custom client for school.
 - **Minecraft Server** — Self-hosted Minecraft server for school.
 - **Web Development** — Learning front-end and back-end development.
+---
+<h2 align="left">🤖 Regarding AI Usage in My Projects</h2>
+
+<p>
+  It's 2026. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. The technology isn't going anywhere, and the industry isn't going to slow down just because you're uncomfortable with change. You can either learn to adapt or get left behind. Your choice.
+</p>
+
+<p>
+  AI was used extensively throughout the development of my projects. It helped accelerate development, implement complex features, research existing implementations, debug problems, and achieve performance optimizations that would otherwise have taken significantly longer.
+</p>
+
+<p>
+  I don't see a reason to apologize for using technology that makes development faster and more capable. I care about the quality, performance, and functionality of my projects, not whether someone gets offended by the tools I use to build them.
+</p>
+
+<p><b>Judge the software, not the tools used to build it.</b></p>
 
 ---
 
