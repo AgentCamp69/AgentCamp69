@@ -1,12 +1,12 @@
 
-<h1 align="left">yo, it's agent 👋</h1>
+<h1 align="left">I Am Agent 👋</h1>
 
 <p align="left">
-  I'm Agent. I enjoy building projects, experimenting with technology, and learning new things.
+  I'm Agent. I enjoy building projects, experimenting with technology, and learning new things!
 </p>
 
 <p align="left">
-  I mainly work on <b>Eaglercraft clients</b>, <b>Minecraft servers</b>,
+  I mainly work on <b>Eaglercraft clients</b>, <b>Minecraft-Servers</b>,
   <b>plugins</b>, and other software projects.
 </p>
 
@@ -16,12 +16,12 @@
 
 ---
 
-<h2 align="left">💻 Languages</h2>
+<h2 align="left">Languages</h2>
 
 <p align="left">
   <a href="https://webassembly.org/" title="WebAssembly">
     <img src="https://cdn.simpleicons.org/webassembly/654FF0" width="44" height="44" alt="WebAssembly" />
-  </a>&nbsp;
+  </a>&nbsp; <-- I am mostly familiar with python.--!
   <a href="https://www.python.org/" title="Python">
     <img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" />
   </a>&nbsp;
@@ -39,7 +39,7 @@
   </a>
 </p>
 
-<h2 align="left">🛠️ Software & Tools</h2>
+<h2 align="left">Software & Tools</h2>
 
 <p align="left">
   <a href="https://www.jetbrains.com/clion/" title="CLion">
@@ -62,15 +62,14 @@
   </a>&nbsp;
 </p>
 
-<h2 align="left">🚀 Currently Working On</h2>
+<h2 align="left">My Current Projectsh2>
 
-- Eaglercraft client development
-- Minecraft server
-- Custom Minecraft plugins
-- Web development and programming projects
+- Eaglercraft Client Development ( Working On School Client )
+- Minecraft Server ( Self-Hosted - For School ) 
+- Front-End & Back-End (LITTLE) Development
 
 ---
 
 <p align="center">
-  <i>building things, breaking things, but learning along the way.</i>
+  <i>Building Cool Tools & Projects, Breaking My Computer More Than Seeing My Family :3, But Learning Along The Way.</i> 
 </p>
