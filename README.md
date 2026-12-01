@@ -1,4 +1,4 @@
-<h1 align="left">I Am Agent 👋</h1>
+<h1 align="left">yo, its agent</h1>
 
 <p align="left">
   I'm Agent. I enjoy building projects, experimenting with technology,
@@ -18,7 +18,7 @@
 
 ---
 
-<h2 align="left">💻 Languages</h2>
+<h2 align="left"> Languages</h2>
 
 <p align="left">
   <a href="https://www.python.org/" title="Python">
@@ -45,7 +45,7 @@
   <b>Primary language:</b> Python
 </p>
 
-<h2 align="left">🛠️ Software & Tools</h2>
+<h2 align="left"> Software & Tools</h2>
 
 <p align="left">
   <a href="https://www.jetbrains.com/clion/" title="CLion">
@@ -68,7 +68,7 @@
   </a>
 </p>
 
-<h2 align="left">🚀 Current Projects</h2>
+<h2 align="left"> Current Projects</h2>
 
 - **Eaglercraft Client Development** — Working on a custom client for school.
 - **Minecraft Server** — Self-hosted Minecraft server for school.
