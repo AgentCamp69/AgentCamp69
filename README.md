@@ -77,7 +77,14 @@
 <h2 align="left"> Certifications</h2>
 
 <p align="left">
-  <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120" height="120" alt="I2CS badge" />
+  <a href="https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity" title="Introduction to Cybersecurity — Cisco">
+    <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120" height="120" alt="Cisco Introduction to Cybersecurity badge" />
+  </a>
+</p>
+
+<p align="left">
+  <b>Introduction to Cybersecurity</b> — Cisco Networking Academy<br />
+  <sub>Threat detection · Network vulnerabilities · Privacy &amp; data confidentiality · Cyber best practices</sub>
 </p>
 
 
