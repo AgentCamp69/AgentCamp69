@@ -74,6 +74,12 @@
 - **Minecraft Server** — Self-hosted Minecraft server for school.
 - **Web Development** — Learning front-end and back-end development.
   
+<h2 align="left"> Certifications</h2>
+
+<p align="left">
+  <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120" height="120" alt="I2CS badge" />
+</p>
+
 
 <h2 align="left"> Regarding AI Usage in My Projects</h2>
 
