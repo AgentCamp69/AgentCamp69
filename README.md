@@ -51,21 +51,21 @@
 
 ## 🎓 Certifications
 
-<table>
-  <tr>
-    <td>
-      <a href="https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity" title="Introduction to Cybersecurity — Cisco">
-        <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="64" height="64" alt="Cisco Introduction to Cybersecurity badge" />
-      </a>
-    </td>
-    <td>
-      <b>Introduction to Cybersecurity</b><br />
-      <sub>Cisco Networking Academy · threat detection, network vulnerabilities, privacy &amp; data confidentiality</sub>
-    </td>
-  </tr>
-</table>
+## <table>
+## <tr>
+##  <td>
+##   <a href="https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity" title="Introduction to Cybersecurity — Cisco">
+##     <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="64" height="64" alt="Cisco Introduction to Cybersecurity badge" />
+##   </a>
+##   </td>
+##   <td>
+##    <b>Introduction to Cybersecurity</b><br />
+##     <sub>Cisco Networking Academy · threat detection, network vulnerabilities, privacy &amp; data confidentiality</sub>
+##    </td>
+##  </tr>
+## </table>
 
-## 🤖 On using AI
+## using AI
 
 > It's 2026, and this is the harsh reality some of you simply cannot accept: AI is changing the world, and it's not waiting for you to catch up. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. You can either adapt or get left behind. Your choice.
 >
