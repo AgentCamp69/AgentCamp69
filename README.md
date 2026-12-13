@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Eaglercraft-client_dev-4c1?style=flat-square" alt="Eaglercraft client dev" />
   <img src="https://img.shields.io/badge/Minecraft-servers_&_plugins-62b47a?style=flat-square" alt="Minecraft servers and plugins" />
-  <img src="https://img.shields.io/badge/Cisco-cybersecurity-1ba0d7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco cybersecurity" />
+  <!-- <img src="https://img.shields.io/badge/Cisco-cybersecurity-1ba0d7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco cybersecurity" /> -->
   <img src="https://komarev.com/ghpvc/?username=AgentCamp69&style=flat-square&color=555&label=profile+views" alt="Profile views" />
 </p>
 
@@ -49,21 +49,23 @@
 | **Minecraft server** | Self-hosted server for school, plus the plugins that run on it |
 | **Web dev** | Getting better at front-end and back-end |
 
+<!--
 ## 🎓 Certifications
 
-## <table>
-## <tr>
-##  <td>
-##   <a href="https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity" title="Introduction to Cybersecurity — Cisco">
-##     <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="64" height="64" alt="Cisco Introduction to Cybersecurity badge" />
-##   </a>
-##   </td>
-##   <td>
-##    <b>Introduction to Cybersecurity</b><br />
-##     <sub>Cisco Networking Academy · threat detection, network vulnerabilities, privacy &amp; data confidentiality</sub>
-##    </td>
-##  </tr>
-## </table>
+<table>
+  <tr>
+    <td>
+      <a href="https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity" title="Introduction to Cybersecurity — Cisco">
+        <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="64" height="64" alt="Cisco Introduction to Cybersecurity badge" />
+      </a>
+    </td>
+    <td>
+      <b>Introduction to Cybersecurity</b><br />
+      <sub>Cisco Networking Academy · threat detection, network vulnerabilities, privacy &amp; data confidentiality</sub>
+    </td>
+  </tr>
+</table>
+-->
 
 ## using AI
 
