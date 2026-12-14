@@ -67,7 +67,7 @@
 </table>
 -->
 
-## using AI
+## AI Usage
 
 > It's 2026, and this is the harsh reality some of you simply cannot accept: AI is changing the world, and it's not waiting for you to catch up. If you're still complaining about developers using AI, you seriously need to reconsider your priorities. AI is a tool, and knowing how to use it effectively is a skill. You can either adapt or get left behind. Your choice.
 >
