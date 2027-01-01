@@ -35,7 +35,7 @@
       <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" /></a>&nbsp;
       <a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" /></a>&nbsp;
       <a href="https://www.virtualbox.org/" title="VirtualBox"><img src="https://raw.githubusercontent.com/VirtualBox/virtualbox/main/doc/manual/en_US/images/vboxlogo.svg" width="36" height="36" alt="VirtualBox" /></a>&nbsp;
-      <a href="https://rea.tools/" title="REA"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/wrench.svg" width="36" height="36" alt="REA" /></a>
+      <a href="https://rea.tools/" title="REA"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAq1BMVEVHcEzt8vbt8vbt8vbt8vbt8vbt8vbt8/ft8vbt8vbw8/fi7/rM5fjx9fgAp/sArP4Arv/z9/qW0PlrsN7c3+LB4PdpxP0OltkAap4AZZcAsv8tqu2+u7ih2P4Dg8EAJk2zs7S44f6ShXyBe3bl5OJYvfoAUXsyIxPDxslJjLXl6OsCpO78/fwWAAMAtf+io6Qntf4BMlN1c3LV7/9gVk7Oz88AQ3bt8vbt8vZuJLi5AAAAOXRSTlMAJa7w/+yZCWIx////////////////////////////////////////////////////////////rSTPWccdAAABM0lEQVR4AaXQhZKDMBRA0WxxTXApUsMhdfn/L9tHph3brd8WeMzBEUI/E47/kyBKCJL5OylwHn83CU3uo4i4+ygg/kHPUGXdtuPERoaazjLU66CpvME2gKpuYkII1i3bJGOOa3kmwT4oIA7CMIqnSUqyEMpnc0zCbFRAEi2ShATLNM5nSZLMVkVcVrVPmhYQd4Xvj4iDwi/S3iriYdXDoQxjSjAeAGkc02zdF7jbbDZ0OyIJh4AOu96OtxUESLquM2+Y9P5Gs2xS6vv9XrMKOhwOzQ1nRm9Ojzah7FVWBa16uOeImpPPDMM+7fZNdH2VsOpVvRlaxKvuzIWPNTtaxxnLtZLE4I3jjH1bQx1XsM+CPZh5HgbA+32Bwn3jkHgfz0i6jz8IKfdMRpAk/nNf7nxB6BeMuihrbjeYIAAAAABJRU5ErkJggg==" width="36" height="36" alt="REA" /></a>
       <br /><sub>&nbsp;</sub>
     </td>
   </tr>
